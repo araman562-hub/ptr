@@ -1,0 +1,1741 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شركة قادة الحاضر للاستشارات والتدريب | Leaders Training Center</title>
+    <meta name="description" content="شركة قادة الحاضر للاستشارات والتدريب - موقع تعريفي يقدم خدمات التدريب والاستشارات في ليبيا">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Tajawal:wght@300;400;500;700;800;900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #003366;
+            --primary-dark: #001a33;
+            --primary-light: #004d99;
+            --secondary: #8DB9CA;
+            --secondary-light: #b8d8e3;
+            --accent: #F15A24;
+            --accent-light: #f47a4f;
+            --accent-dark: #d1441a;
+            --text: #1a1a2e;
+            --text-light: #666;
+            --white: #ffffff;
+            --light-bg: #f8fafb;
+            --whatsapp-green: #25D366;
+            --instagram: #E4405F;
+            --linkedin: #0077B5;
+            --facebook: #1877F2;
+            --gradient-1: linear-gradient(135deg, #003366 0%, #004d99 50%, #003366 100%);
+            --gradient-2: linear-gradient(135deg, #F15A24 0%, #f47a4f 50%, #F15A24 100%);
+            --gradient-3: linear-gradient(135deg, #8DB9CA 0%, #b8d8e3 100%);
+            --shadow-sm: 0 2px 10px rgba(0, 51, 102, 0.06);
+            --shadow-md: 0 5px 25px rgba(0, 51, 102, 0.1);
+            --shadow-lg: 0 15px 40px rgba(0, 51, 102, 0.15);
+            --shadow-xl: 0 25px 60px rgba(0, 51, 102, 0.2);
+            --border-radius-sm: 8px;
+            --border-radius: 16px;
+            --border-radius-lg: 24px;
+            --border-radius-xl: 32px;
+            --transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1.2);
+        }
+
+        body {
+            font-family: 'Cairo', 'Tajawal', sans-serif;
+            line-height: 1.8;
+            color: var(--text);
+            background-color: var(--light-bg);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+
+        @media (min-width: 768px) {
+            .container {
+                padding: 0 24px;
+            }
+        }
+
+        /* ============ PRELOADER ============ */
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--primary);
+            z-index: 99999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: opacity 0.5s, visibility 0.5s;
+        }
+        .preloader.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+        .loader {
+            width: 45px;
+            height: 45px;
+            border: 3px solid rgba(255, 255, 255, 0.3);
+            border-top-color: var(--accent);
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+        }
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+        @media (max-width: 480px) {
+            .loader {
+                width: 35px;
+                height: 35px;
+                border-width: 2px;
+            }
+        }
+
+        /* ============ HEADER TOP BAR ============ */
+        .header-top {
+            background: var(--primary-dark);
+            color: var(--white);
+            padding: 8px 0;
+            font-size: 12px;
+            position: relative;
+            z-index: 1001;
+        }
+        .header-top .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .header-top .contact-links {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .header-top a {
+            color: var(--secondary);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 12px;
+        }
+        .header-top a:hover {
+            color: var(--accent);
+        }
+        .header-top .separator {
+            color: rgba(255, 255, 255, 0.3);
+        }
+        @media (max-width: 480px) {
+            .header-top {
+                font-size: 11px;
+                padding: 6px 0;
+            }
+            .header-top .contact-links {
+                gap: 6px;
+            }
+            .header-top a {
+                font-size: 11px;
+            }
+            .header-top .separator {
+                display: none;
+            }
+        }
+
+        /* ============ HEADER MAIN ============ */
+        .header-main {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            transition: var(--transition);
+            border-bottom: 1px solid rgba(0, 51, 102, 0.06);
+        }
+        .header-main.scrolled {
+            box-shadow: var(--shadow-lg);
+        }
+        .header-main .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 16px;
+            transition: var(--transition);
+        }
+        .header-main.scrolled .container {
+            padding: 8px 16px;
+        }
+        @media (min-width: 768px) {
+            .header-main .container {
+                padding: 14px 24px;
+            }
+            .header-main.scrolled .container {
+                padding: 10px 24px;
+            }
+        }
+
+        /* ============ LOGO AREA ============ */
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            cursor: pointer;
+            transition: var(--transition);
+            flex-shrink: 0;
+        }
+        .logo-area:hover {
+            transform: scale(1.02);
+        }
+        .logo-image-container {
+            width: 55px;
+            height: 55px;
+            border-radius: 14px;
+            overflow: hidden;
+            border: 3px solid var(--accent);
+            box-shadow: 0 4px 15px rgba(241, 90, 36, 0.25);
+            flex-shrink: 0;
+            background: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+        .logo-image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            padding: 4px;
+        }
+        /* شعار افتراضي في حال عدم وجود صورة */
+        .logo-placeholder {
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 26px;
+            font-weight: 900;
+        }
+        .logo-text h1 {
+            font-size: clamp(18px, 3.5vw, 26px);
+            color: var(--primary);
+            line-height: 1.3;
+            font-weight: 900;
+            letter-spacing: -0.5px;
+        }
+        .logo-text .subtitle {
+            font-size: 10px;
+            color: var(--accent);
+            letter-spacing: 1.5px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+        @media (max-width: 480px) {
+            .logo-image-container {
+                width: 42px;
+                height: 42px;
+                border-radius: 10px;
+                border-width: 2px;
+            }
+            .logo-text h1 {
+                font-size: 16px;
+            }
+            .logo-text .subtitle {
+                font-size: 8px;
+                letter-spacing: 1px;
+            }
+            .logo-area {
+                gap: 8px;
+            }
+        }
+
+        /* ============ NAVIGATION ============ */
+        .main-nav {
+            background: transparent;
+        }
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 3px;
+            align-items: center;
+        }
+        .nav-links li a {
+            display: block;
+            color: var(--primary);
+            text-decoration: none;
+            padding: 10px 16px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: var(--transition);
+            border-radius: 25px;
+            position: relative;
+            white-space: nowrap;
+        }
+        .nav-links li a:hover {
+            color: var(--accent);
+            background: rgba(241, 90, 36, 0.05);
+        }
+        .nav-links li a.active {
+            color: var(--white);
+            background: var(--gradient-2);
+            box-shadow: 0 3px 12px rgba(241, 90, 36, 0.3);
+        }
+        .nav-links li a.active:hover {
+            color: var(--white);
+            background: var(--accent-dark);
+        }
+
+        .menu-toggle {
+            display: none;
+            background: var(--primary);
+            border: none;
+            color: var(--white);
+            font-size: 22px;
+            cursor: pointer;
+            padding: 8px 12px;
+            border-radius: 10px;
+            transition: var(--transition);
+            flex-shrink: 0;
+        }
+        .menu-toggle:hover {
+            background: var(--accent);
+        }
+
+        @media (max-width: 1024px) {
+            .menu-toggle {
+                display: block;
+            }
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                right: 0;
+                left: 0;
+                background: var(--white);
+                flex-direction: column;
+                padding: 15px;
+                box-shadow: var(--shadow-xl);
+                border-radius: 0 0 var(--border-radius-lg) var(--border-radius-lg);
+                gap: 5px;
+                z-index: 999;
+            }
+            .nav-links.active {
+                display: flex;
+            }
+            .nav-links li a {
+                padding: 12px 18px;
+                border-radius: var(--border-radius);
+                font-size: 15px;
+            }
+        }
+        @media (max-width: 480px) {
+            .menu-toggle {
+                font-size: 20px;
+                padding: 7px 10px;
+                border-radius: 8px;
+            }
+            .nav-links li a {
+                padding: 10px 15px;
+                font-size: 14px;
+            }
+        }
+
+        /* ============ PAGE SECTIONS ============ */
+        .page-section {
+            padding: clamp(40px, 6vw, 80px) 0;
+            position: relative;
+        }
+        .section-badge {
+            display: inline-block;
+            background: rgba(141, 185, 202, 0.15);
+            color: var(--primary);
+            padding: 6px 16px;
+            border-radius: 25px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+            border: 1px solid rgba(141, 185, 202, 0.3);
+        }
+        .section-title {
+            text-align: center;
+            font-size: clamp(24px, 4.5vw, 38px);
+            color: var(--primary);
+            margin-bottom: 10px;
+            font-weight: 900;
+            letter-spacing: -0.5px;
+        }
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-light);
+            margin-bottom: 40px;
+            font-size: clamp(14px, 2vw, 17px);
+            max-width: 550px;
+            margin-left: auto;
+            margin-right: auto;
+            padding: 0 10px;
+        }
+        .title-underline {
+            width: 50px;
+            height: 3px;
+            background: var(--gradient-2);
+            margin: 0 auto 35px;
+            border-radius: 2px;
+            position: relative;
+        }
+        .title-underline::after {
+            content: '';
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: var(--accent);
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            animation: pulse-underline 2s infinite;
+        }
+        @keyframes pulse-underline {
+            0%,
+            100% {
+                opacity: 0.3;
+                transform: translate(-50%, -50%) scale(1);
+            }
+            50% {
+                opacity: 1;
+                transform: translate(-50%, -50%) scale(1.5);
+            }
+        }
+
+        /* ============ HERO ============ */
+        .hero {
+            background: var(--gradient-1);
+            color: var(--white);
+            padding: clamp(45px, 10vw, 100px) 16px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(241, 90, 36, 0.15) 0%, transparent 70%);
+            top: -150px;
+            left: -150px;
+            border-radius: 50%;
+            animation: float 8s ease-in-out infinite;
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            width: 250px;
+            height: 250px;
+            background: radial-gradient(circle, rgba(141, 185, 202, 0.12) 0%, transparent 70%);
+            bottom: -100px;
+            right: -100px;
+            border-radius: 50%;
+            animation: float 10s ease-in-out infinite reverse;
+        }
+        @keyframes float {
+            0%,
+            100% {
+                transform: translate(0, 0);
+            }
+            50% {
+                transform: translate(20px, -20px);
+            }
+        }
+        .hero .container {
+            position: relative;
+            z-index: 1;
+        }
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+            animation: fadeInUp 0.8s ease;
+        }
+        .hero h2 {
+            font-size: clamp(26px, 7vw, 48px);
+            font-weight: 900;
+            margin-bottom: 15px;
+            line-height: 1.2;
+            animation: fadeInUp 0.8s ease 0.2s both;
+        }
+        .hero .highlight {
+            color: var(--accent);
+            position: relative;
+            display: inline-block;
+        }
+        .hero .highlight::after {
+            content: '';
+            position: absolute;
+            bottom: 3px;
+            left: 0;
+            width: 100%;
+            height: 6px;
+            background: rgba(241, 90, 36, 0.3);
+            border-radius: 3px;
+            z-index: -1;
+        }
+        .hero p {
+            font-size: clamp(14px, 2.5vw, 18px);
+            opacity: 0.9;
+            max-width: 550px;
+            margin: 0 auto 25px;
+            animation: fadeInUp 0.8s ease 0.4s both;
+            padding: 0 10px;
+        }
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+            animation: fadeInUp 0.8s ease 0.6s both;
+        }
+        .hero-stat {
+            text-align: center;
+            min-width: 70px;
+        }
+        .hero-stat .stat-icon {
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+        .hero-stat .stat-text {
+            font-size: 12px;
+            opacity: 0.8;
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @media (max-width: 480px) {
+            .hero-stats {
+                gap: 15px;
+            }
+            .hero-stat .stat-icon {
+                font-size: 24px;
+            }
+            .hero-stat .stat-text {
+                font-size: 11px;
+            }
+        }
+
+        /* ============ SERVICE CARDS ============ */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .service-card-v2 {
+            background: var(--white);
+            border-radius: var(--border-radius-lg);
+            padding: 30px 22px;
+            text-align: center;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid transparent;
+            cursor: pointer;
+            box-shadow: var(--shadow-sm);
+        }
+        .service-card-v2::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--gradient-2);
+            transform: scaleX(0);
+            transition: transform 0.5s ease;
+        }
+        .service-card-v2:hover::before {
+            transform: scaleX(1);
+        }
+        .service-card-v2:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-xl);
+            border-color: rgba(241, 90, 36, 0.2);
+        }
+        .service-card-v2 .icon-circle {
+            width: 65px;
+            height: 65px;
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 18px;
+            font-size: 30px;
+            background: rgba(141, 185, 202, 0.1);
+            transition: var(--transition);
+            transform: rotate(-3deg);
+        }
+        .service-card-v2:hover .icon-circle {
+            background: var(--gradient-1);
+            transform: rotate(0deg) scale(1.08);
+        }
+        .service-card-v2 h3 {
+            font-size: 18px;
+            color: var(--primary);
+            margin-bottom: 8px;
+            font-weight: 800;
+        }
+        .service-card-v2 p {
+            color: var(--text-light);
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        @media (max-width: 480px) {
+            .services-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+            .service-card-v2 {
+                padding: 25px 18px;
+            }
+            .service-card-v2 .icon-circle {
+                width: 55px;
+                height: 55px;
+                font-size: 26px;
+                border-radius: 14px;
+            }
+        }
+
+        /* ============ GALLERY ============ */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        .gallery-item-v2 {
+            position: relative;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            aspect-ratio: 4/3;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: var(--shadow-md);
+            -webkit-tap-highlight-color: transparent;
+        }
+        .gallery-item-v2:active {
+            transform: scale(0.97);
+        }
+        .gallery-item-v2:hover {
+            transform: scale(1.03) translateY(-4px);
+            box-shadow: var(--shadow-xl);
+        }
+        .gallery-item-v2 img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.6s ease;
+        }
+        .gallery-item-v2:hover img {
+            transform: scale(1.12);
+        }
+        .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0, 51, 102, 0.75) 0%, transparent 60%);
+            opacity: 0;
+            transition: var(--transition);
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding: 15px;
+        }
+        .gallery-item-v2:hover .gallery-overlay {
+            opacity: 1;
+        }
+        .gallery-overlay span {
+            color: white;
+            font-size: 16px;
+            font-weight: 700;
+            transform: translateY(15px);
+            transition: transform 0.4s ease;
+        }
+        .gallery-item-v2:hover .gallery-overlay span {
+            transform: translateY(0);
+        }
+        @media (max-width: 600px) {
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 8px;
+            }
+        }
+        @media (max-width: 380px) {
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 6px;
+            }
+        }
+
+        /* ============ LIGHTBOX ============ */
+        .lightbox-v2 {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 20, 40, 0.97);
+            z-index: 99999;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        .lightbox-v2.active {
+            display: flex;
+        }
+        .lightbox-v2 img {
+            max-width: 92%;
+            max-height: 78vh;
+            border-radius: var(--border-radius);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            animation: zoomIn 0.4s ease;
+        }
+        @keyframes zoomIn {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+        .lightbox-close-v2 {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: rgba(241, 90, 36, 0.9);
+            color: white;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            font-size: 18px;
+            cursor: pointer;
+            transition: var(--transition);
+            z-index: 100000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .lightbox-close-v2:hover {
+            background: var(--accent);
+            transform: rotate(90deg) scale(1.1);
+        }
+        .lightbox-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.15);
+            color: white;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            font-size: 16px;
+            cursor: pointer;
+            transition: var(--transition);
+            backdrop-filter: blur(5px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .lightbox-nav:hover {
+            background: var(--accent);
+        }
+        .lightbox-nav.prev {
+            left: 10px;
+        }
+        .lightbox-nav.next {
+            right: 10px;
+        }
+        .lightbox-counter-v2 {
+            color: white;
+            margin-top: 15px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+        @media (max-width: 480px) {
+            .lightbox-close-v2 {
+                width: 35px;
+                height: 35px;
+                font-size: 16px;
+                top: 10px;
+                left: 10px;
+            }
+            .lightbox-nav {
+                width: 35px;
+                height: 35px;
+                font-size: 14px;
+            }
+            .lightbox-nav.prev {
+                left: 5px;
+            }
+            .lightbox-nav.next {
+                right: 5px;
+            }
+        }
+
+        /* ============ CLIENTS ============ */
+        .clients-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+        .client-card-v2 {
+            background: var(--white);
+            border-radius: var(--border-radius-lg);
+            padding: 25px 20px;
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid rgba(0, 51, 102, 0.06);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+        }
+        .client-card-v2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: var(--gradient-2);
+            transform: scaleX(0);
+            transition: transform 0.5s ease;
+        }
+        .client-card-v2:hover::after {
+            transform: scaleX(1);
+        }
+        .client-card-v2:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+            border-color: rgba(241, 90, 36, 0.2);
+        }
+        .client-logo-container-v2 {
+            width: 100%;
+            height: 90px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 15px;
+            padding: 10px;
+            background: var(--light-bg);
+            border-radius: var(--border-radius);
+            transition: var(--transition);
+        }
+        .client-card-v2:hover .client-logo-container-v2 {
+            background: rgba(141, 185, 202, 0.1);
+        }
+        .client-logo-container-v2 img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            transition: var(--transition);
+        }
+        .client-card-v2:hover .client-logo-container-v2 img {
+            transform: scale(1.06);
+        }
+        .client-card-v2 h4 {
+            color: var(--primary);
+            font-size: 16px;
+            font-weight: 800;
+        }
+        @media (max-width: 600px) {
+            .clients-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
+            }
+            .client-card-v2 {
+                padding: 18px 12px;
+            }
+            .client-logo-container-v2 {
+                height: 70px;
+                margin-bottom: 10px;
+            }
+            .client-card-v2 h4 {
+                font-size: 14px;
+            }
+        }
+        @media (max-width: 380px) {
+            .clients-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 8px;
+            }
+        }
+
+        /* ============ CONTACT ============ */
+        .contact-container-v2 {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .contact-card-v2 {
+            background: var(--white);
+            border-radius: var(--border-radius-xl);
+            padding: 35px 25px;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid rgba(0, 51, 102, 0.05);
+        }
+        .contact-item-v2 {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 16px;
+            padding: 18px 20px;
+            background: var(--light-bg);
+            border-radius: var(--border-radius);
+            transition: var(--transition);
+            border: 1px solid transparent;
+            cursor: pointer;
+        }
+        .contact-item-v2:hover {
+            background: var(--white);
+            border-color: rgba(241, 90, 36, 0.2);
+            transform: translateX(-6px);
+            box-shadow: var(--shadow-md);
+        }
+        .contact-icon-v2 {
+            font-size: 26px;
+            min-width: 48px;
+            width: 48px;
+            height: 48px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(141, 185, 202, 0.15);
+            transition: var(--transition);
+            flex-shrink: 0;
+        }
+        .contact-item-v2:hover .contact-icon-v2 {
+            background: var(--gradient-1);
+            transform: scale(1.08) rotate(-3deg);
+        }
+        .contact-detail-v2 {
+            text-align: right;
+            flex: 1;
+            min-width: 0;
+        }
+        .contact-detail-v2 h4 {
+            color: var(--primary);
+            font-size: 12px;
+            margin-bottom: 3px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        .contact-detail-v2 a,
+        .contact-detail-v2 p {
+            color: var(--text);
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 700;
+            transition: var(--transition);
+            word-break: break-all;
+        }
+        .contact-detail-v2 a:hover {
+            color: var(--accent);
+        }
+        /* واتساب */
+        .whatsapp-contact-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 5px;
+        }
+        .whatsapp-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--whatsapp-green) !important;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        .whatsapp-link:hover {
+            color: #1da851 !important;
+            transform: scale(1.03);
+        }
+        .whatsapp-icon-svg {
+            width: 22px;
+            height: 22px;
+            flex-shrink: 0;
+        }
+        @media (max-width: 480px) {
+            .contact-card-v2 {
+                padding: 25px 16px;
+                border-radius: var(--border-radius-lg);
+            }
+            .contact-item-v2 {
+                padding: 14px 15px;
+                gap: 12px;
+                margin-bottom: 12px;
+            }
+            .contact-icon-v2 {
+                width: 40px;
+                height: 40px;
+                font-size: 22px;
+                border-radius: 12px;
+                min-width: 40px;
+            }
+            .contact-detail-v2 a,
+            .contact-detail-v2 p {
+                font-size: 14px;
+            }
+            .whatsapp-link {
+                font-size: 13px;
+            }
+            .whatsapp-icon-svg {
+                width: 18px;
+                height: 18px;
+            }
+        }
+
+        /* ============ FLOATING SOCIAL ICONS ============ */
+        .floating-social {
+            position: fixed;
+            right: 12px;
+            bottom: 90px;
+            z-index: 998;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .floating-social a {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: var(--transition);
+            box-shadow: var(--shadow-md);
+            position: relative;
+        }
+        .floating-social a:hover {
+            transform: scale(1.15) translateX(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+        .floating-social a .tooltip {
+            position: absolute;
+            right: 55px;
+            background: var(--primary);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 11px;
+            white-space: nowrap;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            pointer-events: none;
+            font-weight: 600;
+        }
+        .floating-social a:hover .tooltip {
+            opacity: 1;
+            visibility: visible;
+        }
+        .floating-social .instagram-float {
+            background: var(--instagram);
+        }
+        .floating-social .linkedin-float {
+            background: var(--linkedin);
+        }
+        .floating-social .facebook-float {
+            background: var(--facebook);
+        }
+        .floating-social svg {
+            width: 20px;
+            height: 20px;
+            fill: white;
+        }
+        @media (max-width: 480px) {
+            .floating-social {
+                right: 8px;
+                bottom: 75px;
+                gap: 8px;
+            }
+            .floating-social a {
+                width: 36px;
+                height: 36px;
+            }
+            .floating-social svg {
+                width: 16px;
+                height: 16px;
+            }
+            .floating-social a .tooltip {
+                right: 45px;
+                font-size: 10px;
+                padding: 4px 10px;
+            }
+        }
+
+        /* ============ SCROLL TO TOP ============ */
+        .scroll-top {
+            position: fixed;
+            bottom: 20px;
+            left: 12px;
+            width: 42px;
+            height: 42px;
+            background: var(--gradient-2);
+            color: white;
+            border: none;
+            border-radius: 14px;
+            font-size: 18px;
+            cursor: pointer;
+            z-index: 997;
+            transition: var(--transition);
+            box-shadow: 0 6px 20px rgba(241, 90, 36, 0.3);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(15px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .scroll-top.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        .scroll-top:hover {
+            background: var(--accent-dark);
+            transform: translateY(-4px);
+            box-shadow: 0 10px 28px rgba(241, 90, 36, 0.4);
+        }
+        @media (max-width: 480px) {
+            .scroll-top {
+                width: 36px;
+                height: 36px;
+                border-radius: 12px;
+                font-size: 16px;
+                bottom: 15px;
+                left: 8px;
+            }
+        }
+
+        /* ============ FOOTER ============ */
+        .footer-v2 {
+            background: var(--primary-dark);
+            color: var(--white);
+            padding: 45px 0 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        .footer-v2::before {
+            content: '';
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(241, 90, 36, 0.08) 0%, transparent 70%);
+            top: -80px;
+            right: -80px;
+            border-radius: 50%;
+        }
+        .footer-grid-v2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 30px;
+            margin-bottom: 35px;
+            position: relative;
+            z-index: 1;
+        }
+        .footer-col-v2 h4 {
+            color: var(--secondary);
+            font-size: 16px;
+            margin-bottom: 18px;
+            font-weight: 800;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        .footer-col-v2 h4::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 30px;
+            height: 2px;
+            background: var(--accent);
+            border-radius: 2px;
+        }
+        .footer-col-v2 p,
+        .footer-col-v2 a {
+            color: #aabbcc;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 8px;
+            font-size: 13px;
+            transition: var(--transition);
+        }
+        .footer-col-v2 a:hover {
+            color: var(--accent);
+            transform: translateX(-4px);
+        }
+        .footer-bottom-v2 {
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            padding-top: 18px;
+            text-align: center;
+            font-size: 13px;
+            opacity: 0.7;
+            position: relative;
+            z-index: 1;
+        }
+        @media (max-width: 480px) {
+            .footer-v2 {
+                padding: 35px 0 15px;
+            }
+            .footer-grid-v2 {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .footer-col-v2 h4 {
+                font-size: 15px;
+                margin-bottom: 14px;
+            }
+        }
+
+        /* ============ FADE IN ANIMATION ============ */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(25px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ============ SMOOTH TOUCH ============ */
+        @media (hover: none) and (pointer: coarse) {
+            .service-card-v2:hover,
+            .client-card-v2:hover,
+            .gallery-item-v2:hover,
+            .contact-item-v2:hover {
+                transform: none;
+            }
+            .service-card-v2:active {
+                transform: scale(0.97);
+            }
+            .client-card-v2:active {
+                transform: scale(0.97);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ============ PRELOADER ============ -->
+    <div class="preloader" id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- ============ HEADER TOP BAR ============ -->
+    <div class="header-top">
+        <div class="container">
+            <div class="contact-links">
+                <a href="tel:+218915766117">📞 0915766117</a>
+                <span class="separator">|</span>
+                <a href="tel:+218925620306">0925620306</a>
+            </div>
+            <span style="color:var(--secondary-light);font-size:11px;">✉️ info@leaders-training.ly</span>
+        </div>
+    </div>
+
+    <!-- ============ HEADER MAIN ============ -->
+    <header class="header-main" id="headerMain">
+        <div class="container">
+            <div class="logo-area" onclick="showPage('home')">
+                <!--
+                ╔══════════════════════════════════════════════════════╗
+                ║  🖼️ مكان وضع شعار الشركة                            ║
+                ║  استبدل الرابط في src="" برابط شعارك                ║
+                ║  مثال: src="images/logo.png"                         ║
+                ║  أو استخدم المسار الكامل للصورة                      ║
+                ╚══════════════════════════════════════════════════════╝
+                -->
+                <div class="logo-image-container">
+                    <!-- ضع رابط شعارك هنا داخل src -->
+                    <img src="https://via.placeholder.com/120x120/003366/F15A24?text=L" alt="شعار قادة الحاضر">
+                    <!-- اذا لم يكن لديك شعار بعد، سيظهر هذا المكان المخصص -->
+                </div>
+                <div class="logo-text">
+                    <h1>قادة الحاضر</h1>
+                    <div class="subtitle">Leaders Training Center</div>
+                    <div class="subtitle" style="color:var(--secondary);">للاستشارات والتدريب</div>
+                </div>
+            </div>
+            <button class="menu-toggle" onclick="toggleMenu()" aria-label="القائمة">☰</button>
+            <nav class="main-nav">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home" class="active" onclick="showPage('home')">🏠 الرئيسية</a></li>
+                    <li><a href="#services" onclick="showPage('services')">⚙️ خدماتنا</a></li>
+                    <li><a href="#portfolio" onclick="showPage('portfolio')">🖼️ أعمالنا</a></li>
+                    <li><a href="#clients" onclick="showPage('clients')">🤝 عملاؤنا</a></li>
+                    <li><a href="#contact" onclick="showPage('contact')">📞 تواصل</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==================== PAGE: HOME ==================== -->
+    <div id="page-home" class="page-content">
+        <section class="hero">
+            <div class="container">
+                <div class="hero-badge">🌟 Leaders Training Center</div>
+                <h2>قادة <span class="highlight">الحاضر</span><br>للاستشارات والتدريب</h2>
+                <p>شريكك الاستراتيجي في بناء القدرات وتطوير المهارات. نوفر بيئة تدريبية متكاملة وخدمات استشارية متميزة في جميع أنحاء ليبيا</p>
+                <div class="hero-stats">
+                    <div class="hero-stat"><div class="stat-icon">🏢</div><div class="stat-text">قاعات مجهزة</div></div>
+                    <div class="hero-stat"><div class="stat-icon">🌍</div><div class="stat-text">جميع المدن</div></div>
+                    <div class="hero-stat"><div class="stat-icon">🤝</div><div class="stat-text">شركاء موثوقون</div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="page-section" style="background: var(--white);">
+            <div class="container">
+                <div style="text-align:center;"><span class="section-badge">ماذا نقدم</span></div>
+                <h2 class="section-title">خدماتنا الرئيسية</h2>
+                <div class="title-underline"></div>
+                <div class="services-grid">
+                    <div class="service-card-v2 fade-in">
+                        <div class="icon-circle">🏢</div>
+                        <h3>مساحات عمل وقاعات تدريب</h3>
+                        <p>قاعات مجهزة بأحدث التقنيات في طرابلس، بنغازي، مصراتة وجميع المدن الليبية</p>
+                    </div>
+                    <div class="service-card-v2 fade-in">
+                        <div class="icon-circle">📋</div>
+                        <h3>تنظيم الفعاليات والمؤتمرات</h3>
+                        <p>تنظيم احترافي للقمم التجارية والاستثمارية والطبية وورش العمل</p>
+                    </div>
+                    <div class="service-card-v2 fade-in">
+                        <div class="icon-circle">📚</div>
+                        <h3>الدورات التدريبية وورش العمل</h3>
+                        <p>تصميم وتنفيذ برامج تدريبية مخصصة تلبي احتياجات المنظمات الدولية والمحلية</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ==================== PAGE: SERVICES ==================== -->
+    <div id="page-services" class="page-content" style="display: none;">
+        <section class="page-section">
+            <div class="container">
+                <div style="text-align:center;"><span class="section-badge">⚙️ خدماتنا</span></div>
+                <h2 class="section-title">خدماتنا المتكاملة</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">نقدم حلولاً شاملة تلبي احتياجات المنظمات الدولية والمحلية في ليبيا</p>
+                <div class="services-grid">
+                    <div class="service-card-v2 fade-in">
+                        <div class="icon-circle">🏢</div>
+                        <h3>مساحات عمل وقاعات تدريب</h3>
+                        <p>قاعات مجهزة بالكامل بأحدث الوسائل التعليمية والتقنية في جميع المدن الليبية</p>
+                    </div>
+                    <div class="service-card-v2 fade-in">
+                        <div class="icon-circle">🎤</div>
+                        <h3>تنظيم المؤتمرات والقمم</h3>
+                        <p>تنظيم احترافي للقمم التجارية والاستثمارية والطبية بكافة تفاصيلها</p>
+                    </div>
+                    <div class="service-card-v2 fade-in">
+                        <div class="icon-circle">📚</div>
+                        <h3>الدورات التدريبية وورش العمل</h3>
+                        <p>تصميم وتنفيذ برامج تدريبية مخصصة تلبي احتياجات مؤسستك</p>
+                    </div>
+                    <div class="service-card-v2 fade-in">
+                        <div class="icon-circle">🎪</div>
+                        <h3>قاعات المناسبات</h3>
+                        <p>قاعات مجهزة للمناسبات والاحتفالات والفعاليات الخاصة</p>
+                    </div>
+                    <div class="service-card-v2 fade-in">
+                        <div class="icon-circle">🚛</div>
+                        <h3>خدمات لوجستية</h3>
+                        <p>نقل، تجهيز، وإدارة لوجستية متكاملة لجميع أنواع الفعاليات</p>
+                    </div>
+                    <div class="service-card-v2 fade-in">
+                        <div class="icon-circle">🌍</div>
+                        <h3>تغطية جميع المدن</h3>
+                        <p>نعمل في طرابلس، بنغازي، مصراتة، الزاوية، سبها وكل المدن الليبية</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ==================== PAGE: PORTFOLIO ==================== -->
+    <div id="page-portfolio" class="page-content" style="display: none;">
+        <section class="page-section" style="background: var(--white);">
+            <div class="container">
+                <div style="text-align:center;"><span class="section-badge">🖼️ معرض الأعمال</span></div>
+                <h2 class="section-title">آخر أعمالنا</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">معرض الصور لآخر أعمالنا وفعالياتنا | اضغط على الصورة للتكبير</p>
+
+                <!--
+                ╔══════════════════════════════════════════════════════════════╗
+                ║  📸 طريقة تغيير الصور:                                       ║
+                ║  ابحث عن <img src="رابط-الصورة" alt="صورتنا">               ║
+                ║  استبدل "رابط-الصورة" برابط صورتك                           ║
+                ║  مثال: src="images/مؤتمري.jpg"                              ║
+                ║  أو استخدم مسار: src="images/folder/photo.jpg"              ║
+                ║  لإضافة صورة جديدة: انسخ كود gallery-item-v2 كاملاً          ║
+                ╚══════════════════════════════════════════════════════════════╝
+                -->
+                <div class="gallery-grid" id="galleryGrid">
+                    <div class="gallery-item-v2 fade-in" onclick="openLightboxV2(this)"><img src="https://picsum.photos/seed/w1/600/450" alt="صورتنا"><div class="gallery-overlay"><span>🔍 عرض</span></div></div>
+                    <div class="gallery-item-v2 fade-in" onclick="openLightboxV2(this)"><img src="https://picsum.photos/seed/w2/600/450" alt="صورتنا"><div class="gallery-overlay"><span>🔍 عرض</span></div></div>
+                    <div class="gallery-item-v2 fade-in" onclick="openLightboxV2(this)"><img src="https://picsum.photos/seed/w3/600/450" alt="صورتنا"><div class="gallery-overlay"><span>🔍 عرض</span></div></div>
+                    <div class="gallery-item-v2 fade-in" onclick="openLightboxV2(this)"><img src="https://picsum.photos/seed/w4/600/450" alt="صورتنا"><div class="gallery-overlay"><span>🔍 عرض</span></div></div>
+                    <div class="gallery-item-v2 fade-in" onclick="openLightboxV2(this)"><img src="https://picsum.photos/seed/w5/600/450" alt="صورتنا"><div class="gallery-overlay"><span>🔍 عرض</span></div></div>
+                    <div class="gallery-item-v2 fade-in" onclick="openLightboxV2(this)"><img src="https://picsum.photos/seed/w6/600/450" alt="صورتنا"><div class="gallery-overlay"><span>🔍 عرض</span></div></div>
+                    <div class="gallery-item-v2 fade-in" onclick="openLightboxV2(this)"><img src="https://picsum.photos/seed/w7/600/450" alt="صورتنا"><div class="gallery-overlay"><span>🔍 عرض</span></div></div>
+                    <div class="gallery-item-v2 fade-in" onclick="openLightboxV2(this)"><img src="https://picsum.photos/seed/w8/600/450" alt="صورتنا"><div class="gallery-overlay"><span>🔍 عرض</span></div></div>
+                    <div class="gallery-item-v2 fade-in" onclick="openLightboxV2(this)"><img src="https://picsum.photos/seed/w9/600/450" alt="صورتنا"><div class="gallery-overlay"><span>🔍 عرض</span></div></div>
+                    <div class="gallery-item-v2 fade-in" onclick="openLightboxV2(this)"><img src="https://picsum.photos/seed/w10/600/450" alt="صورتنا"><div class="gallery-overlay"><span>🔍 عرض</span></div></div>
+                    <div class="gallery-item-v2 fade-in" onclick="openLightboxV2(this)"><img src="https://picsum.photos/seed/w11/600/450" alt="صورتنا"><div class="gallery-overlay"><span>🔍 عرض</span></div></div>
+                    <div class="gallery-item-v2 fade-in" onclick="openLightboxV2(this)"><img src="https://picsum.photos/seed/w12/600/450" alt="صورتنا"><div class="gallery-overlay"><span>🔍 عرض</span></div></div>
+                    <div class="gallery-item-v2 fade-in" onclick="openLightboxV2(this)"><img src="https://picsum.photos/seed/w13/600/450" alt="صورتنا"><div class="gallery-overlay"><span>🔍 عرض</span></div></div>
+                    <div class="gallery-item-v2 fade-in" onclick="openLightboxV2(this)"><img src="https://picsum.photos/seed/w14/600/450" alt="صورتنا"><div class="gallery-overlay"><span>🔍 عرض</span></div></div>
+                    <div class="gallery-item-v2 fade-in" onclick="openLightboxV2(this)"><img src="https://picsum.photos/seed/w15/600/450" alt="صورتنا"><div class="gallery-overlay"><span>🔍 عرض</span></div></div>
+                    <div class="gallery-item-v2 fade-in" onclick="openLightboxV2(this)"><img src="https://picsum.photos/seed/w16/600/450" alt="صورتنا"><div class="gallery-overlay"><span>🔍 عرض</span></div></div>
+                    <div class="gallery-item-v2 fade-in" onclick="openLightboxV2(this)"><img src="https://picsum.photos/seed/w17/600/450" alt="صورتنا"><div class="gallery-overlay"><span>🔍 عرض</span></div></div>
+                    <div class="gallery-item-v2 fade-in" onclick="openLightboxV2(this)"><img src="https://picsum.photos/seed/w18/600/450" alt="صورتنا"><div class="gallery-overlay"><span>🔍 عرض</span></div></div>
+                    <div class="gallery-item-v2 fade-in" onclick="openLightboxV2(this)"><img src="https://picsum.photos/seed/w19/600/450" alt="صورتنا"><div class="gallery-overlay"><span>🔍 عرض</span></div></div>
+                    <div class="gallery-item-v2 fade-in" onclick="openLightboxV2(this)"><img src="https://picsum.photos/seed/w20/600/450" alt="صورتنا"><div class="gallery-overlay"><span>🔍 عرض</span></div></div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Lightbox V2 -->
+    <div class="lightbox-v2" id="lightboxV2">
+        <button class="lightbox-close-v2" onclick="closeLightboxV2()">✕</button>
+        <button class="lightbox-nav prev" onclick="navigateLightbox(-1)">❮</button>
+        <button class="lightbox-nav next" onclick="navigateLightbox(1)">❯</button>
+        <img src="" alt="صورة مكبرة" id="lightboxImgV2">
+        <div class="lightbox-counter-v2" id="lightboxCounterV2"></div>
+    </div>
+
+    <!-- ==================== PAGE: CLIENTS ==================== -->
+    <div id="page-clients" class="page-content" style="display: none;">
+        <section class="page-section" style="background: var(--white);">
+            <div class="container">
+                <div style="text-align:center;"><span class="section-badge">🤝 شركاء النجاح</span></div>
+                <h2 class="section-title">عملاؤنا وشركاؤنا</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">نفخر بثقة عملائنا وشركائنا</p>
+                <div class="clients-grid">
+                    <div class="client-card-v2 fade-in">
+                        <div class="client-logo-container-v2">
+                            <!-- استبدل الرابط بشعار MIASIT -->
+                            <img src="https://via.placeholder.com/200x100/003366/FFFFFF?text=MIASIT" alt="MIASIT">
+                        </div>
+                        <h4>MIASIT</h4>
+                    </div>
+                    <div class="client-card-v2 fade-in">
+                        <div class="client-logo-container-v2">
+                            <!-- استبدل الرابط بشعار منظمة ODP -->
+                            <img src="https://via.placeholder.com/200x100/8DB9CA/003366?text=ODP" alt="منظمة ODP">
+                        </div>
+                        <h4>منظمة ODP</h4>
+                    </div>
+                    <div class="client-card-v2 fade-in">
+                        <div class="client-logo-container-v2">
+                            <!-- استبدل الرابط بشعار جمعية الأشعة الليبية -->
+                            <img src="https://via.placeholder.com/200x100/F15A24/FFFFFF?text=جمعية+الأشعة" alt="جمعية الأشعة الليبية">
+                        </div>
+                        <h4>جمعية الأشعة الليبية</h4>
+                    </div>
+                    <div class="client-card-v2 fade-in">
+                        <div class="client-logo-container-v2">
+                            <!-- استبدل الرابط بشعار مؤسسة الشيخ الطاهر الزاوي -->
+                            <img src="https://via.placeholder.com/200x100/003366/F15A24?text=الطاهر+الزاوي" alt="مؤسسة الشيخ الطاهر الزاوي">
+                        </div>
+                        <h4>مؤسسة الشيخ الطاهر الزاوي</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ==================== PAGE: CONTACT ==================== -->
+    <div id="page-contact" class="page-content" style="display: none;">
+        <section class="page-section">
+            <div class="container">
+                <div style="text-align:center;"><span class="section-badge">📞 تواصل معنا</span></div>
+                <h2 class="section-title">تواصل معنا</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">نسعد بتواصلكم ونرحب باستفساراتكم</p>
+                <div class="contact-container-v2">
+                    <div class="contact-card-v2">
+                        <!-- الهاتف -->
+                        <div class="contact-item-v2">
+                            <div class="contact-icon-v2">📞</div>
+                            <div class="contact-detail-v2">
+                                <h4>اتصل بنا</h4>
+                                <a href="tel:+218915766117">0915766117</a>
+                                <span style="color:var(--text-light);margin:0 6px;font-size:14px;">|</span>
+                                <a href="tel:+218925620306">0925620306</a>
+                            </div>
+                        </div>
+
+                        <!-- واتساب -->
+                        <div class="contact-item-v2">
+                            <div class="contact-icon-v2">💬</div>
+                            <div class="contact-detail-v2">
+                                <h4>واتساب</h4>
+                                <div class="whatsapp-contact-row">
+                                    <a href="https://wa.me/218915766117" target="_blank" class="whatsapp-link">
+                                        <svg class="whatsapp-icon-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                        0915766117
+                                    </a>
+                                    <span style="color:var(--text-light);margin:0 6px;font-size:14px;">|</span>
+                                    <a href="https://wa.me/218925620306" target="_blank" class="whatsapp-link">
+                                        <svg class="whatsapp-icon-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                        0925620306
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- البريد الإلكتروني -->
+                        <div class="contact-item-v2">
+                            <div class="contact-icon-v2">✉️</div>
+                            <div class="contact-detail-v2">
+                                <h4>البريد الإلكتروني</h4>
+                                <a href="mailto:info@leaders-training.ly">info@leaders-training.ly</a>
+                            </div>
+                        </div>
+
+                        <!-- المقر -->
+                        <div class="contact-item-v2">
+                            <div class="contact-icon-v2">📍</div>
+                            <div class="contact-detail-v2">
+                                <h4>مقرنا الرئيسي</h4>
+                                <p>طرابلس - ليبيا</p>
+                            </div>
+                        </div>
+
+                        <!-- التغطية -->
+                        <div class="contact-item-v2">
+                            <div class="contact-icon-v2">🌍</div>
+                            <div class="contact-detail-v2">
+                                <h4>نغطي جميع المدن الليبية</h4>
+                                <p style="font-weight:400;font-size:13px;">طرابلس، بنغازي، مصراتة، الزاوية، سبها، الخمس، طبرق، درنة، سرت، البيضاء، وجميع المدن</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ============ FLOATING SOCIAL MEDIA ICONS ============ -->
+    <!--
+    ╔══════════════════════════════════════════════════════════╗
+    ║  📱 أيقونات التواصل الاجتماعي العائمة                    ║
+    ║  استبدل الروابط التالية بروابط حساباتك:                   ║
+    ║  instagram: https://instagram.com/your-account           ║
+    ║  linkedin:  https://linkedin.com/company/your-company    ║
+    ║  facebook:  https://facebook.com/your-page               ║
+    ╚══════════════════════════════════════════════════════════╝
+    -->
+    <div class="floating-social">
+        <!-- انستجرام -->
+        <a href="https://instagram.com/" target="_blank" class="instagram-float" aria-label="انستجرام">
+            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            <span class="tooltip">انستجرام</span>
+        </a>
+        <!-- لينكد إن -->
+        <a href="https://linkedin.com/" target="_blank" class="linkedin-float" aria-label="لينكد إن">
+            <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            <span class="tooltip">لينكد إن</span>
+        </a>
+        <!-- فيسبوك -->
+        <a href="https://facebook.com/" target="_blank" class="facebook-float" aria-label="فيسبوك">
+            <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            <span class="tooltip">فيسبوك</span>
+        </a>
+    </div>
+
+    <!-- ============ SCROLL TO TOP ============ -->
+    <button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="العودة للأعلى">↑</button>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer-v2">
+        <div class="container">
+            <div class="footer-grid-v2">
+                <div class="footer-col-v2">
+                    <h4>قادة الحاضر</h4>
+                    <p>شركة رائدة في مجال الاستشارات والتدريب وتنظيم الفعاليات في ليبيا. نوفر بيئة تدريبية متكاملة وخدمات مهنية للمنظمات الدولية والمحلية.</p>
+                </div>
+                <div class="footer-col-v2">
+                    <h4>روابط سريعة</h4>
+                    <a href="#" onclick="showPage('home')">🏠 الرئيسية</a>
+                    <a href="#" onclick="showPage('services')">⚙️ خدماتنا</a>
+                    <a href="#" onclick="showPage('portfolio')">🖼️ أعمالنا</a>
+                    <a href="#" onclick="showPage('clients')">🤝 عملاؤنا</a>
+                    <a href="#" onclick="showPage('contact')">📞 تواصل</a>
+                </div>
+                <div class="footer-col-v2">
+                    <h4>تواصل معنا</h4>
+                    <p>📞 0915766117 | 0925620306</p>
+                    <p>💬 واتساب: 0915766117</p>
+                    <p>✉️ info@leaders-training.ly</p>
+                    <p>📍 طرابلس - ليبيا</p>
+                </div>
+            </div>
+            <div class="footer-bottom-v2">
+                <p>© 2025 شركة قادة الحاضر للاستشارات والتدريب. جميع الحقوق محفوظة. Leaders Training Center</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ============ PRELOADER ============
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.getElementById('preloader').classList.add('hidden');
+            }, 500);
+        });
+
+        // ============ HEADER SCROLL EFFECT ============
+        const headerMain = document.getElementById('headerMain');
+        const scrollTopBtn = document.getElementById('scrollTop');
+        window.addEventListener('scroll', () => {
+            headerMain.classList.toggle('scrolled', window.scrollY > 40);
+            scrollTopBtn.classList.toggle('visible', window.scrollY > 400);
+        });
+
+        // ============ PAGE NAVIGATION ============
+        function showPage(pageName) {
+            document.querySelectorAll('.page-content').forEach(page => page.style.display = 'none');
+            const selectedPage = document.getElementById('page-' + pageName);
+            if (selectedPage) selectedPage.style.display = 'block';
+
+            document.querySelectorAll('.nav-links li a').forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('onclick') && link.getAttribute('onclick').includes(pageName)) {
+                    link.classList.add('active');
+                }
+            });
+
+            document.getElementById('navLinks').classList.remove('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+
+            setTimeout(() => {
+                document.querySelectorAll('.fade-in').forEach(el => el.classList.add('visible'));
+            }, 100);
+        }
+
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+
+        // ============ LIGHTBOX ============
+        let currentImagesV2 = [];
+        let currentIndexV2 = 0;
+
+        function openLightboxV2(element) {
+            const lightbox = document.getElementById('lightboxV2');
+            const lightboxImg = document.getElementById('lightboxImgV2');
+            const lightboxCounter = document.getElementById('lightboxCounterV2');
+            const galleryGrid = document.getElementById('galleryGrid');
+            currentImagesV2 = Array.from(galleryGrid.querySelectorAll('.gallery-item-v2 img'));
+            currentIndexV2 = currentImagesV2.indexOf(element.querySelector('img'));
+
+            lightboxImg.src = element.querySelector('img').src;
+            lightboxCounter.textContent = `صورة ${currentIndexV2 + 1} من ${currentImagesV2.length}`;
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightboxV2() {
+            document.getElementById('lightboxV2').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function navigateLightbox(direction) {
+            currentIndexV2 = (currentIndexV2 + direction + currentImagesV2.length) % currentImagesV2.length;
+            document.getElementById('lightboxImgV2').src = currentImagesV2[currentIndexV2].src;
+            document.getElementById('lightboxCounterV2').textContent = `صورة ${currentIndexV2 + 1} من ${currentImagesV2.length}`;
+        }
+
+        document.addEventListener('keydown', (e) => {
+            const lightbox = document.getElementById('lightboxV2');
+            if (lightbox.classList.contains('active')) {
+                if (e.key === 'ArrowRight') navigateLightbox(-1);
+                else if (e.key === 'ArrowLeft') navigateLightbox(1);
+                else if (e.key === 'Escape') closeLightboxV2();
+            }
+        });
+
+        // ============ CLOSE MOBILE MENU ON OUTSIDE CLICK ============
+        document.addEventListener('click', (e) => {
+            const navLinks = document.getElementById('navLinks');
+            const menuToggle = document.querySelector('.menu-toggle');
+            if (navLinks.classList.contains('active') &&
+                !navLinks.contains(e.target) &&
+                !menuToggle.contains(e.target)) {
+                navLinks.classList.remove('active');
+            }
+        });
+
+        // ============ INIT ============
+        document.addEventListener('DOMContentLoaded', () => {
+            showPage('home');
+            setTimeout(() => {
+                document.querySelectorAll('.fade-in').forEach(el => el.classList.add('visible'));
+            }, 150);
+        });
+    </script>
+</body>
+</html>
